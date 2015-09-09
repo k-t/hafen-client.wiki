@@ -14,6 +14,7 @@
 * Quick craft window 
 * Online/offline notification for kins
 * Optional free rotation camera
+* Grid overlay
 
 #### From [bdew's client](https://github.com/bdew-hnh/hafen-client/)
 
