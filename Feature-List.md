@@ -15,7 +15,7 @@
 * Online/offline notification for kins
 * Optional free rotation camera
 
-#### From [bdew's client](https://github.com/bdew-hh/hafen-client/)
+#### From [bdew's client](https://github.com/bdew-hnh/hafen-client/)
 
 * Completion percent overlay text on items (from )
 
