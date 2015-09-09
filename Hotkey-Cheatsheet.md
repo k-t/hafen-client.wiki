@@ -1,5 +1,13 @@
+=== Global
+
 | Hotkey | Description |
 | :---: | --- |
 | `Alt`+`C` | Open quick craft window
 | `Alt`+`M` | Toggle minimap
 | `Alt`+`S` | Toggle study window
+| `Ctrl`+`N` | Toggle nightvision
+
+=== Inventory
+
+| `Ctrl`+`Alt`+`Click` | Drop all similar items from the inventory
+| `Shift`+`Alt`+`Click` | Transfers all similar items from the inventory
