@@ -9,12 +9,11 @@
 
   * Additional meters for Hunger and FEP
   * Completion percent overlay text on items (from [bdew's client](https://github.com/bdew-hh/hafen-client/))
-  * Mass transfer for inventories (from [Ender](https://github.com/EnderWiggin/hafen-client/))
+  * Mass transfer for inventories (from [Ender's client](https://github.com/EnderWiggin/hafen-client/))
   * Movement by holding left mouse button
   * Nightvision
   * Quick craft window
-  * Quick access to hand slots (from [Ender
-s client](https://github.com/EnderWiggin/hafen-client/))
+  * Quick access to hand slots (from [Ender's client](https://github.com/EnderWiggin/hafen-client/))
   * Online/offline notification for kins
   * Optional free rotation camera
   * Option to disable flavor objects (from [romovs client](https://github.com/romovs/hafen-client/))
