@@ -6,6 +6,7 @@
 | `Alt`+`M` | Toggle minimap
 | `Alt`+`S` | Toggle study window
 | `Ctrl`+`N` | Toggle nightvision
+| `Ctrl`+`G` | Toggle grid overlay
 
 ### Inventory
 
