@@ -18,7 +18,7 @@
 
 #### From [bdew's client](https://github.com/bdew-hnh/hafen-client/)
 
-* Completion percent overlay text on items (from )
+* Completion percent overlay text on items
 
 #### From [Ender's client](https://github.com/EnderWiggin/hafen-client/)
 
