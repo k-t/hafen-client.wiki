@@ -26,4 +26,4 @@
 
 #### From [romovs client](https://github.com/romovs/hafen-client/)
  
-* Option to disable flavor objects ()
+* Option to disable flavor objects
