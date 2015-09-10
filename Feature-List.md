@@ -23,6 +23,7 @@
 #### From [Ender's client](https://github.com/EnderWiggin/hafen-client/)
 
 * Mass transfer for inventories
+* Mass transfer for stockpiles
 * Quick access to hand slots
 
 #### From [romovs client](https://github.com/romovs/hafen-client/)
