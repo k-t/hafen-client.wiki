@@ -13,4 +13,4 @@
 | Hotkey | Description |
 | :---: | --- |
 | `Ctrl`+`Alt`+`Click` | Drop all similar items from the inventory
-| `Shift`+`Alt`+`Click` | Transfers all similar items from the inventory
+| `Shift`+`Alt`+`Click` | Transfer all similar items from the inventory
