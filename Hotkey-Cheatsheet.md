@@ -1,7 +1,7 @@
 ### Global
 
 | Hotkey | Description |
-| :---: | --- |
+| :--- | --- |
 | `Alt`+`C` | Open quick craft window
 | `Alt`+`M` | Toggle minimap
 | `Alt`+`R` | Toggle custom minimap icons
@@ -12,14 +12,14 @@
 ### Inventory
 
 | Hotkey | Description |
-| :---: | --- |
+| :--- | --- |
 | `Ctrl`+`Alt`+`Click` | Drop all similar items from the inventory
 | `Shift`+`Alt`+`Click` | Transfer all similar items from the inventory
 
 ### Stockpiles
 
 | Hotkey | Description |
-| :---: | --- |
+| :--- | --- |
 | `Ctrl`+`Click` | Transfer single item from the stockpile to inventory
 | `Ctrl`+`Alt`+`Click` | Transfer all items from the stockpile to inventory
 | `Shift`+`Click` | Transfer single item to the stockpile from the inventory
