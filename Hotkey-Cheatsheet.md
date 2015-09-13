@@ -9,7 +9,7 @@
 | `Ctrl`+`N` | Toggle nightvision
 | `Ctrl`+`G` | Toggle grid overlay
 
-### Inventory
+### Inventory and containers
 
 | Hotkey | Description |
 | :--- | --- |
