@@ -15,10 +15,12 @@
 * Online/offline notification for kins
 * Optional free rotation camera
 * Grid overlay
+* Mine support radius
 
 #### From [bdew's client](https://github.com/bdew-hnh/hafen-client/)
 
 * Completion percent overlay text on items
+* World tooltip showing plant stages, tree growth level and object damage
 
 #### From [Ender's client](https://github.com/EnderWiggin/hafen-client/)
 
