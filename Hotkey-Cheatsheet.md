@@ -16,6 +16,7 @@
 | :--- | --- |
 | `Ctrl`+`Alt`+`Click` | Drop all similar items from the inventory
 | `Shift`+`Alt`+`Click` | Transfer all similar items from the inventory
+| `Alt`+`Wheel` | Transfer items in order by the average quality
 
 ### Stockpiles
 
