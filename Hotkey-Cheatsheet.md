@@ -3,6 +3,7 @@
 | Hotkey | Description |
 | :--- | --- |
 | `Alt`+`C` | Open quick craft window
+| `Alt`+`D` | Show object radius
 | `Alt`+`M` | Toggle minimap
 | `Alt`+`R` | Toggle custom minimap icons
 | `Alt`+`S` | Toggle study window
