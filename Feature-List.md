@@ -17,6 +17,7 @@
 * Grid overlay
 * Mine support radius
 * Game time indicator from legacy haven
+* Item transfer by the average quality
 
 #### From [bdew's client](https://github.com/bdew-hnh/hafen-client/)
 
