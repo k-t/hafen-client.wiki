@@ -16,6 +16,7 @@
 * Optional free rotation camera
 * Grid overlay
 * Mine support radius
+* Game time indicator from legacy haven
 
 #### From [bdew's client](https://github.com/bdew-hnh/hafen-client/)
 
