@@ -4,11 +4,11 @@
 | :--- | --- |
 | `Alt`+`C` | Open quick craft window
 | `Alt`+`D` | Show object radius
+| `Alt`+`G` | Toggle grid overlay
 | `Alt`+`M` | Toggle minimap
+| `Alt`+`N` | Toggle nightvision
 | `Alt`+`R` | Toggle custom minimap icons
 | `Alt`+`S` | Toggle study window
-| `Alt`+`N` | Toggle nightvision
-| `Alt`+`G` | Toggle grid overlay
 
 ### Inventory and containers
 
