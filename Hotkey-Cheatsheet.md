@@ -7,8 +7,8 @@
 | `Alt`+`M` | Toggle minimap
 | `Alt`+`R` | Toggle custom minimap icons
 | `Alt`+`S` | Toggle study window
-| `Ctrl`+`N` | Toggle nightvision
-| `Ctrl`+`G` | Toggle grid overlay
+| `Alt`+`N` | Toggle nightvision
+| `Alt`+`G` | Toggle grid overlay
 
 ### Inventory and containers
 
