@@ -9,6 +9,7 @@
 | `Alt`+`N` | Toggle nightvision
 | `Alt`+`R` | Toggle custom minimap icons
 | `Alt`+`S` | Toggle study window
+| `Shift`+`R` | Toggle run mode (instead of `Ctrl`+`R` in vanilla)
 
 ### Inventory and containers
 
