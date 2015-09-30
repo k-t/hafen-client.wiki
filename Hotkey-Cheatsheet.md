@@ -2,6 +2,7 @@
 
 | Hotkey | Description |
 | :--- | --- |
+| `Alt`+`B` | Open quick build window
 | `Alt`+`C` | Open quick craft window
 | `Alt`+`D` | Show object radius
 | `Alt`+`G` | Toggle grid overlay
