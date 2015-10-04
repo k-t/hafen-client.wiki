@@ -6,8 +6,10 @@
 | `Alt`+`C` | Open quick craft window
 | `Alt`+`D` | Show object radius
 | `Alt`+`G` | Toggle grid overlay
+| `Alt`+`H` | Show/hide item on mouse cursor
 | `Alt`+`M` | Toggle minimap
 | `Alt`+`N` | Toggle nightvision
+| `Alt`+`Q` | Toggle item quality display
 | `Alt`+`R` | Toggle custom minimap icons
 | `Alt`+`S` | Toggle study window
 | `Shift`+`R` | Toggle run mode (instead of `Ctrl`+`R` in vanilla)
@@ -28,3 +30,11 @@
 | `Ctrl`+`Alt`+`Click` | Transfer all items from the stockpile to inventory
 | `Shift`+`Click` | Transfer single item to the stockpile from the inventory
 | `Shift`+`Alt`+`Click` | Transfer all items to the stockpile from the inventory
+
+
+### Map
+
+| Hotkey | Description |
+| :--- | --- |
+| `Alt`+`Click` | Show world tooltip (works on items and tiles)
+| `Alt`+`Shift`+`Click` | Use inpect tool on the item
