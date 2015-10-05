@@ -7,6 +7,7 @@
 | `Alt`+`D` | Show object radius
 | `Alt`+`G` | Toggle grid overlay
 | `Alt`+`H` | Show/hide item on mouse cursor
+| `Alt`+`K` | Switch deck
 | `Alt`+`M` | Toggle minimap
 | `Alt`+`N` | Toggle nightvision
 | `Alt`+`Q` | Toggle item quality display
