@@ -6,23 +6,31 @@
 * Minimap uses custom marker to show player and party members direction
 * View radius
 
+#### Combat
+
+* Ability to rename decks
+* Ability to switch decks using quick switch widget
+* Additional defense bar display
+
 #### Misc
 
 * Additional meters for Hunger and FEP
 * Movement by holding left mouse button
 * Nightvision
-* Quick craft window 
+* Quick craft and build windows 
 * Online/offline notification for kins
-* Optional free rotation camera
+* Free rotation camera
 * Grid overlay
 * Mine support radius
 * Game time indicator from legacy haven
 * Item transfer by the average quality
+* Item quality display with 3 modes: all, average and max
 
 #### From [bdew's client](https://github.com/bdew-hnh/hafen-client/)
 
 * Completion percent overlay text on items
 * World tooltip showing plant stages, tree growth level and object damage
+* Auto study
 
 #### From [Ender's client](https://github.com/EnderWiggin/hafen-client/)
 
@@ -33,3 +41,4 @@
 #### From [romovs client](https://github.com/romovs/hafen-client/)
  
 * Option to disable flavor objects
+* Simplified crops
