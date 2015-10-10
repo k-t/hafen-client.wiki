@@ -25,12 +25,16 @@
 * Game time indicator from legacy haven
 * Item transfer by the average quality
 * Item quality display with 3 modes: all, average and max
+* Autohearth
+* Alert on unknown and red players
+* Configurable cupboard size
 
 #### From [bdew's client](https://github.com/bdew-hnh/hafen-client/)
 
 * Completion percent overlay text on items
 * World tooltip showing plant stages, tree growth level and object damage
 * Auto study
+* Cursor item hide
 
 #### From [Ender's client](https://github.com/EnderWiggin/hafen-client/)
 
