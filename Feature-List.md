@@ -1,3 +1,9 @@
+#### Combat
+
+* Ability to rename decks
+* Ability to switch decks using quick switch widget
+* Additional defense bar display
+
 #### Minimap
 
 * Optional minimap saving
@@ -5,12 +11,6 @@
 * Extended minimap radar with toggles for bushes, trees and rocks (by [Darki](https://github.com/KH-/hafen-client/))
 * Minimap uses custom marker to show player and party members direction
 * View radius
-
-#### Combat
-
-* Ability to rename decks
-* Ability to switch decks using quick switch widget
-* Additional defense bar display
 
 #### Misc
 
