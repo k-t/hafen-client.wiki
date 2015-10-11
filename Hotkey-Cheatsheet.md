@@ -5,6 +5,7 @@
 | `Alt`+`B` | Open quick build window
 | `Alt`+`C` | Open quick craft window
 | `Alt`+`D` | Show object radius
+| `Alt`+`F` | Toggle "friendly fire"
 | `Alt`+`G` | Toggle grid overlay
 | `Alt`+`H` | Show/hide item on mouse cursor
 | `Alt`+`K` | Switch deck
