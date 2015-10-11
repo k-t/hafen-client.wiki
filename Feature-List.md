@@ -3,6 +3,7 @@
 * Ability to rename decks
 * Ability to switch decks using quick switch widget
 * Additional defense bar display
+* "Friendly fire" mode to prevent accidental aggro on allied players
 
 #### Minimap
 
