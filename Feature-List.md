@@ -42,6 +42,7 @@
 * Mass transfer for inventories
 * Mass transfer for stockpiles
 * Quick access to hand slots
+* Account storing
 
 #### From [romovs client](https://github.com/romovs/hafen-client/)
  
