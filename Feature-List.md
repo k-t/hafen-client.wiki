@@ -11,7 +11,7 @@
 * Floating and resizable minimap window
 * Extended minimap radar with toggles for bushes, trees and rocks (by [Darki](https://github.com/KH-/hafen-client/))
 * Minimap uses custom marker to show player and party members direction
-* View radius
+* Precise view radius (based on [legacy XCom's client](https://github.com/X-com/Haven-and-Hearth-client-modified-by-Ender/tree/Apoc_lite))
 
 #### Misc
 
@@ -36,6 +36,7 @@
 * World tooltip showing plant stages, tree growth level and object damage
 * Auto study
 * Cursor item hide
+* Object overlay with damage and growth stages
 
 #### From [Ender's client](https://github.com/EnderWiggin/hafen-client/)
 
