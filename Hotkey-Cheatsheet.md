@@ -8,6 +8,7 @@
 | `Alt`+`F` | Toggle "friendly fire" mode
 | `Alt`+`G` | Toggle grid overlay
 | `Alt`+`H` | Show/hide item on mouse cursor
+| `Alt`+`I` | Toggle object info (damage, growth stage) overlay 
 | `Alt`+`K` | Switch deck
 | `Alt`+`M` | Toggle minimap
 | `Alt`+`N` | Toggle nightvision
@@ -22,7 +23,8 @@
 | :--- | --- |
 | `Ctrl`+`Alt`+`Click` | Drop all similar items from the inventory
 | `Shift`+`Alt`+`Click` | Transfer all similar items from the inventory
-| `Alt`+`Wheel` | Transfer items in order by the average quality
+| `Alt`+`Wheel` | Transfer items in order by the highest average quality
+| `Alt`+`Shift`+`Wheel` | Transfer items in order by the lowest average quality
 
 ### Stockpiles
 
