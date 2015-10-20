@@ -29,6 +29,7 @@
 * Autohearth
 * Alert on unknown and red players
 * Configurable cupboard size
+* Tool that allows to plant trees in the center of the selected tile
 
 #### From [bdew's client](https://github.com/bdew-hnh/hafen-client/)
 
