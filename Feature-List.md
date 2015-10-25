@@ -50,3 +50,4 @@
  
 * Option to disable flavor objects
 * Simplified crops
+* Total armor display
