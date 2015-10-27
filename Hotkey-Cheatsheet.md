@@ -15,6 +15,7 @@
 | `Alt`+`Q` | Toggle item quality display
 | `Alt`+`R` | Toggle custom minimap icons
 | `Alt`+`S` | Toggle study window
+| `Alt`+`T` | Toggle tile transitions
 | `Ctrl`+`Home` | Turn camera in the northern direction
 | `Shift`+`R` | Toggle run mode (instead of `Ctrl`+`R` in vanilla)
 
