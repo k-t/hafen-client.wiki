@@ -1,7 +1,7 @@
 ### Global
 
 | Hotkey | Description |
-| :--- | --- |
+| :---:| --- |
 | `Q` | Pick nearest (in the radius of 3 tiles) forageable
 | `Alt`+`B` | Open quick build window
 | `Alt`+`C` | Open quick craft window
