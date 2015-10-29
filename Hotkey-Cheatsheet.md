@@ -23,7 +23,7 @@
 ### Inventory and containers
 
 | Hotkey | Description |
-| :--- | --- |
+| :---:| --- |
 | `Ctrl`+`Alt`+`Click` | Drop all similar items from the inventory
 | `Shift`+`Alt`+`Click` | Transfer all similar items from the inventory
 | `Alt`+`Wheel` | Transfer items in order by the highest average quality
@@ -32,7 +32,7 @@
 ### Stockpiles
 
 | Hotkey | Description |
-| :--- | --- |
+| :---:| --- |
 | `Ctrl`+`Click` | Transfer single item from the stockpile to inventory
 | `Ctrl`+`Alt`+`Click` | Transfer all items from the stockpile to inventory
 | `Shift`+`Click` | Transfer single item to the stockpile from the inventory
@@ -42,6 +42,6 @@
 ### Map
 
 | Hotkey | Description |
-| :--- | --- |
+| :---:| --- |
 | `Alt`+`Click` | Show world tooltip (works on items and tiles)
 | `Alt`+`Shift`+`Click` | Use inpect tool on the item
