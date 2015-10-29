@@ -2,7 +2,7 @@
 
 | Hotkey | Description |
 | :---:| --- |
-| `Q` | Pick nearest (in the radius of 3 tiles) forageable
+| `Q` | Pick nearest forageable in the radius of 3 tiles
 | `Alt`+`B` | Open quick build window
 | `Alt`+`C` | Open quick craft window
 | `Alt`+`D` | Show object radius
