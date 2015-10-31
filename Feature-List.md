@@ -45,6 +45,7 @@
 * Mass transfer for stockpiles
 * Quick access to hand slots
 * Account storing
+* Percentage display on the hourglass
 
 #### From [romovs client](https://github.com/romovs/hafen-client/)
  
