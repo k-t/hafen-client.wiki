@@ -3,33 +3,45 @@
 * Ability to rename decks
 * Ability to switch decks using quick switch widget
 * Additional defense bar display
-* "Friendly fire" mode to prevent accidental aggro on allied players
+* "Friendly fire" mode to prevent accidental aggro on allied players 
 
 #### Minimap
 
-* Optional minimap saving
+* Optional saving of minimap tiles
 * Floating and resizable minimap window
 * Extended minimap radar with toggles for bushes, trees and rocks (by [Darki](https://github.com/KH-/hafen-client/))
 * Minimap uses custom marker to show player and party members direction
 * Precise view radius (based on [legacy XCom's client](https://github.com/X-com/Haven-and-Hearth-client-modified-by-Ender/tree/Apoc_lite))
 
+#### UI
+
+* Ability to move chat panel and change its width
+* Ability to move and rotate belts
+* Additional belt for `Fn` keys
+* Additional meters for Hunger and FEP
+* Game time indicator from legacy haven
+* Separate study window
+
 #### Misc
 
-* Additional meters for Hunger and FEP
 * Movement by holding left mouse button
 * Nightvision
 * Quick craft and build windows 
 * Online/offline notification for kins
 * Free rotation camera
 * Grid overlay
-* Mine support radius
-* Game time indicator from legacy haven
+* Mine support and beehive radiuses
 * Item transfer by the average quality
 * Item quality display with 3 modes: all, average and max
 * Autohearth
 * Alert on unknown and red players
 * Configurable cupboard size
-* Tool that allows to plant trees in the center of the selected tile
+* Tool to plant trees in the center of the selected tile
+* Tools to fill troughs, chicken coops, tar kilns and smelters
+* Tool to pickup all nearest mussels
+* Ability to pick up forageables using hotkey
+* Mode to automatically transfer arrows from the opened quiver to the inventory
+* Ability to disable tile transitions
 
 #### From [bdew's client](https://github.com/bdew-hnh/hafen-client/)
 
