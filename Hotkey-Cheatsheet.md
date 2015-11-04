@@ -25,8 +25,9 @@
 
 | Hotkey | Description |
 | :---:| --- |
-| `Ctrl`+`Alt`+`Click` | Drop all similar items from the inventory
-| `Shift`+`Alt`+`Click` | Transfer all similar items from the inventory
+| `Ctrl`+`Alt`+`L Click` | Drop all similar items from the inventory
+| `Shift`+`Alt`+`L Click` | Transfer all similar items from the inventory
+| `Shift`+`Alt`+`R Click` | Transfer all similar items of the same quality from the inventory
 | `Alt`+`Wheel` | Transfer items in order by the highest average quality
 | `Alt`+`Shift`+`Wheel` | Transfer items in order by the lowest average quality
 
