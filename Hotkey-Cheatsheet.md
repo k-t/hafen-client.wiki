@@ -2,7 +2,7 @@
 
 | Hotkey | Description |
 | :---:| --- |
-| `Q` | Pick nearest forageable (radius can be specified through settings)
+| `Q` | Pick nearest forageable (search radius can be changed in settings)
 | `W` | Drink from flasks and tea pots placed in the inventory
 | `Alt`+`B` | Open quick build window
 | `Alt`+`C` | Open quick craft window
