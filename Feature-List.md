@@ -42,6 +42,9 @@
 * Ability to pick up forageables using hotkey
 * Mode to automatically transfer arrows from the opened quiver to the inventory
 * Ability to disable tile transitions
+* Option to show timestamps in chat
+* Chat messages in the format `hs:<secret>` are displayed as links that allow to add kin by the secret on click
+* Additional command to add kins by secrets listed in a text file
 
 #### From [bdew's client](https://github.com/bdew-hnh/hafen-client/)
 
