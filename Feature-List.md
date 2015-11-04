@@ -38,7 +38,7 @@
 * Configurable cupboard size
 * Tool to plant trees in the center of the selected tile
 * Tools to fill troughs, chicken coops, tar kilns and smelters
-* Tool to pickup all nearest mussels
+* Tool for gathering all nearest mussels
 * Ability to pick up forageables using hotkey
 * Mode to automatically transfer arrows from the opened quiver to the inventory
 * Ability to disable tile transitions
