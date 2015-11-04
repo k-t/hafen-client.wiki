@@ -3,6 +3,7 @@
 | Hotkey | Description |
 | :---:| --- |
 | `Q` | Pick nearest forageable in the radius of 3 tiles
+| `W` | Drink from flasks and tea pots placed in the inventory
 | `Alt`+`B` | Open quick build window
 | `Alt`+`C` | Open quick craft window
 | `Alt`+`D` | Show object radius
