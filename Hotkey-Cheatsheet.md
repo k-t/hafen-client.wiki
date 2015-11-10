@@ -19,7 +19,7 @@
 | `Alt`+`R` | Toggle custom minimap icons
 | `Alt`+`S` | Toggle study window
 | `Alt`+`T` | Toggle tile transitions
-| `Ctrl`+`P` | Hide crops and trees
+| `Ctrl`+`H` | Hide crops and trees
 | `Ctrl`+`Home` | Turn camera in the northern direction
 | `Shift`+`I` | Toggle names over hearth fires and other objects
 | `Shift`+`R` | Toggle run mode (instead of `Ctrl`+`R` in vanilla)
