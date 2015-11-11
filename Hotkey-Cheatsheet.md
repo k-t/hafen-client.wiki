@@ -4,12 +4,12 @@
 | :---:| --- |
 | `Q` | Pick nearest forageable (search radius can be changed in settings)
 | `W` | Drink from flasks and tea pots placed in the inventory
+| `E` | Show/hide item on mouse cursor
 | `Alt`+`B` | Open quick build window
 | `Alt`+`C` | Open quick craft window
 | `Alt`+`D` | Show object radius
 | `Alt`+`F` | Toggle "friendly fire" mode
 | `Alt`+`G` | Toggle grid overlay
-| `Alt`+`H` | Show/hide item on mouse cursor
 | `Alt`+`I` | Toggle object info (damage, growth stage) overlay 
 | `Alt`+`K` | Switch deck
 | `Alt`+`M` | Toggle minimap
@@ -23,6 +23,7 @@
 | `Ctrl`+`Home` | Turn camera in the northern direction
 | `Shift`+`I` | Toggle names over hearth fires and other objects
 | `Shift`+`R` | Toggle run mode (instead of `Ctrl`+`R` in vanilla)
+| `Ctrl`+`Alt` | Shows/hides item quality text depending whether it's hidden or not
 
 ### Inventory and containers
 
