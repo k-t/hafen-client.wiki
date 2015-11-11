@@ -61,6 +61,7 @@
 * Quick access to hand slots
 * Account storing
 * Percentage display on the hourglass
+* Movement paths (not configurable as for now)
 
 #### From [romovs client](https://github.com/romovs/hafen-client/)
  
