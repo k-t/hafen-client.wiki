@@ -4,7 +4,7 @@
 | :---:| --- |
 | `Q` | Pick nearest forageable (search radius can be changed in settings)
 | `W` | Drink from flasks and tea pots placed in the inventory
-| `E` | Show/hide item on mouse cursor
+| `R` | Show/hide item on mouse cursor
 | `Alt`+`B` | Open quick build window
 | `Alt`+`C` | Open quick craft window
 | `Alt`+`D` | Show object radius
